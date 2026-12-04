@@ -1,0 +1,11 @@
+{
+  "name": "kursovaya-plugin",
+  "owner": { "name": "st1xuka-web" },
+  "plugins": [
+    {
+      "name": "kz-kursovaya",
+      "source": "./plugins/kz-kursovaya",
+      "description": "Курстық жұмысты қазақ тілінде жазу, тексеру және сызбалар"
+    }
+  ]
+}
