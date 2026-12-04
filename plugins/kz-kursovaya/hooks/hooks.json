@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "[ -f PROGRESS.md ] && echo '=== Текущий прогресс курсовой ===' && cat PROGRESS.md && echo '================================' || echo 'PROGRESS.md не найден. Начните с: /kursovaya <тема>'"
+          }
+        ]
+      }
+    ]
+  }
+}
